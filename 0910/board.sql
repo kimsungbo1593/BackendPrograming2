@@ -1,11 +1,11 @@
 -- 데이터베이스 생성 : jinsookdb는 데이터베이스명
 CREATE DATABASE backend;
-
+DROP DATABASE backend;
 -- 사용자 생성
-CREATE USER jskim@localhost IDENTIFIED BY '1111';
+reread_dbCREATE USER sbkim@localhost IDENTIFIED BY '1111';
 
 -- 사용자의 db에 대한 권한 부여
-GRANT ALL privileges ON backend.* TO jskim@localhost WITH GRANT OPTION;
+GRANT ALL privileges ON backend.* TO sbkim@localhost WITH GRANT OPTION;
 
 -- 권한 갱신
 FLUSH PRIVILEGES;
